@@ -1,1 +1,1 @@
-Original SVG artwork. Inter and Alpha Lyrae glyphs are outlined; their SIL Open Font Licenses are in `licenses/`. Product marks retain their owners’ rights.
+The two SVG banners illustrate the range sum example in the [README](../README.md). The lettering uses outlines from Inter, Alpha Lyrae and JetBrains Mono. Their SIL Open Font Licenses are in [licenses](licenses/).
